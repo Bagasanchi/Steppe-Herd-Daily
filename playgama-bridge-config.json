@@ -1,0 +1,19 @@
+{
+    "advertisement": {
+        "interstitial": {
+            "placements": [
+                { "id": "level_completed" }
+            ]
+        },
+        "rewarded": {
+            "placements": [
+                { "id": "hint" }
+            ]
+        }
+    },
+    "social": {
+        "shares": [
+            { "id": "score", "text": "I brought the herd home in Steppe Herd Daily. Can you beat my moves?" }
+        ]
+    }
+}
